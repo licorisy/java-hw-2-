@@ -2,7 +2,7 @@ public class main2 {
     public static void main(String[] args) {
 
         int money = 100;
-        int x = 1700;
+        int x = 1100;
         int percent;
         if (x > 1000) {
             percent = 1;
