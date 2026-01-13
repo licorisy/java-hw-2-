@@ -4,8 +4,8 @@ public class Main {
     public static void main(String[] args) {
 
         int amount = 13676;
-        int bonusprice = 20;
-        int cash = amount / bonusprice;
+        int bonusPrice = 20;
+        int cash = amount / bonusPrice;
         System.out.println(cash);
 
     }
